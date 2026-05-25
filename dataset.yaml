@@ -1,0 +1,7 @@
+path: C:/Users/Legion/Downloads/datasets
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: display_board
+  1: train_symbol
